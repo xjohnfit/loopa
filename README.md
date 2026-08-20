@@ -103,7 +103,7 @@ loopa/
   backend/         Express API — auth, tasks, categories, days
   mobile/          Expo / React Native app
   kubernetes/      Deployment manifests (templated, rendered per-deploy)
-  branding/        Transparent-background mark export for external/portfolio use
+  marketing/       Transparent-background mark export + banners for external/portfolio use
   .github/workflows/  CI/CD pipeline
 ```
 

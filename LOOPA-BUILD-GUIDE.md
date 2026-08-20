@@ -85,7 +85,7 @@ loopa/
     backend-service.yml
     cluster-issuer-{prod,staging}.yml
     ingress.yml
-  branding/
+  marketing/
     loopa-mark-1024-transparent.png  # for portfolio/external use, not used by the app
   .github/workflows/deploy.yml
 ```
@@ -438,7 +438,8 @@ export const getMonthMatrix = (month: Date): Date[][] => { /* ... */ };
 
 ### 4.7 App icon, splash screen, EAS
 
-- `assets/` holds the generated icon (light/dark/tinted iOS variants), Android adaptive icon layers (foreground/background/monochrome), splash mark, and favicon — all produced by `scripts/generate-assets.py` (Pillow), so the brand mark can be regenerated if the palette ever changes. The mark itself is a geometric "L" monogram whose foot kicks up into a checkmark flick — a Loopa letter-mark and a checkmark at once. `branding/loopa-mark-1024-transparent.png` is the same mark exported transparent and full-bleed (no OS icon safe-zone padding) for use outside the app — READMEs, portfolios, anywhere the actual `.ipa`/adaptive-icon constraints don't apply.
+- `assets/` holds the generated icon (light/dark/tinted iOS variants), Android adaptive icon layers (foreground/background/monochrome), splash mark, and favicon — all produced by `scripts/generate-assets.py`, so every exported size stays in sync. The brand mark itself lives as a single vector source of truth at `marketing/loopa-mark.svg` — an open abstract loop whose tail sweeps inward, evoking both "loop" (the app's name) and the daily-progress ring already used in the app UI (`mobile/src/components/ui/ProgressRing.tsx`). The script rasterizes that SVG via `rsvg-convert` at whatever size/color/background each output needs (requires `rsvg-convert` on PATH, e.g. `brew install librsvg`); re-run it after changing the palette in `mobile/src/theme/colors.ts` or editing the mark's SVG.
+- `marketing/` holds external-use brand assets built from the same mark: `loopa-mark.svg` (the editable vector) and `loopa-mark-1024-transparent.png` (transparent, full-bleed, no OS icon safe-zone padding — for READMEs, portfolios, banners, anywhere the `.ipa`/adaptive-icon constraints don't apply). `generate-assets.py` regenerates this PNG too, so it never drifts from the in-app icon's mark.
 - `app.json` configures `expo-splash-screen` (solid brand color + white mark, separate light/dark variants) and `ios.bundleIdentifier: com.xjohnfitcodes.loopa`.
 - `eas.json` defines `development` / `preview` / `production` build profiles. The EAS project is linked via `extra.eas.projectId` (`eas init`).
 
