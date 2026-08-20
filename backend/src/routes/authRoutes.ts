@@ -1,6 +1,7 @@
 import { Router } from 'express';
 import { pool } from '../lib/DBConn';
 import { comparePassword, hashPassword, signToken } from '../lib/auth';
+import { requireAuth } from '../middleware/requireAuth';
 
 const router = Router();
 
@@ -47,6 +48,11 @@ router.post('/login', async (req, res) => {
   }
 
   res.json({ token: signToken(user.id) });
+});
+
+router.delete('/me', requireAuth, async (req, res) => {
+  await pool.query('DELETE FROM users WHERE id = $1', [req.userId]);
+  res.status(204).send();
 });
 
 export default router;
