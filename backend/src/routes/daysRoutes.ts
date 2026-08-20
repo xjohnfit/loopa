@@ -18,7 +18,7 @@ router.get('/:date', async (req, res) => {
      WHERE t.user_id = $2
        AND (
          (t.recurrence = 'recurring' AND t.created_at::date <= $1
-           AND (t.archived_at IS NULL OR t.archived_at::date >= $1))
+           AND (t.archived_at IS NULL OR t.archived_at::date > $1))
          OR
          (t.recurrence = 'once' AND t.scheduled_date = $1 AND t.archived_at IS NULL)
        )
