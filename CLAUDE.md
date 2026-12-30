@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-Loopa is a daily task planner: React Native/Expo mobile app + Express/Postgres API, deployed to a self-managed K3s cluster with a GitHub Actions CI/CD pipeline and an EAS-built iOS app. It's a portfolio project meant to run as a real production system, not a demo — see `README.md` for the product pitch and `LOOPA-BUILD-GUIDE.md` for the full technical write-up (schema, every route, design system, deployment pipeline).
+Loopa Pro is a daily task planner: React Native/Expo mobile app + Express/Postgres API, deployed to a self-managed K3s cluster with a GitHub Actions CI/CD pipeline and an EAS-built iOS app. It's a portfolio project meant to run as a real production system, not a demo — see `README.md` for the product pitch and `LOOPA-BUILD-GUIDE.md` for the full technical write-up (schema, every route, design system, deployment pipeline).
 
 ## Repo layout
 
@@ -13,7 +13,7 @@ backend/      Express API — auth, tasks, categories, days
 mobile/       Expo / React Native app
 kubernetes/   Deployment manifests (templated with envsubst, rendered per-deploy)
 appstore/     App Store submission writeup + screenshots (REVIEW-CREDENTIALS.local.md is gitignored)
-marketing/    Transparent-background mark export for external/portfolio use
+design/       Logo master (brand/mark.svg) + transparent export; not served or bundled
 .github/workflows/  CI/CD pipeline (deploy.yml)
 ```
 

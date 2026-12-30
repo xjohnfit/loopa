@@ -1,4 +1,4 @@
-# Loopa — App Store Connect submission content
+# Loopa Pro — App Store Connect submission content
 
 Everything below is ready to copy-paste into App Store Connect. Screenshots are in
 `appstore/screenshots/`. See the bottom of this file for what's still manual.
@@ -29,7 +29,7 @@ day progress) — not empty states.
 
 ## 2. App name & subtitle
 
-**Name** (30 char max): `Loopa`
+**Name** (30 char max): `Loopa Pro`
 
 **Subtitle** (30 char max, shown under the name in search/product page):
 `Routines, done your way`
@@ -48,7 +48,7 @@ A daily planner that separates your real routine from one-off to-dos, groups eve
 ## 4. Description (4000 char max)
 
 ```
-Most to-do apps make you choose between "simple" and "actually useful." Loopa doesn't.
+Most to-do apps make you choose between "simple" and "actually useful." Loopa Pro doesn't.
 
 It separates the two kinds of things that live on a real daily list — the routine you repeat every day, and the one-off thing you just need to remember today — instead of dumping both into one undifferentiated pile that gets messier the longer you use the app.
 
@@ -67,9 +67,9 @@ Email/password sign-in, your session token held in the device's secure storage, 
 DESIGNED LIKE SOMETHING YOU'D PAY FOR
 A custom icon, splash screen, and design system — not the default framework look — with full light and dark mode that follows your system setting.
 
-Loopa is a small, focused app that does one thing well: it helps you tell the difference between what you do every day and what you just need to remember today, and it never lets either one get lost in a pile.
+Loopa Pro is a small, focused app that does one thing well: it helps you tell the difference between what you do every day and what you just need to remember today, and it never lets either one get lost in a pile.
 ```
-(1,777 chars — well under the 4000 limit, room to expand later)
+(1,876 chars — well under the 4000 limit, room to expand later)
 
 ---
 
@@ -80,7 +80,7 @@ todo,tasks,daily planner,routine,habit,checklist,productivity,schedule,organizer
 ```
 (93 chars)
 
-Don't repeat words already in the app name/subtitle ("Loopa", "routine") — Apple
+Don't repeat words already in the app name/subtitle ("Loopa Pro", "routine") — Apple
 indexes those automatically, so this list is tuned to add *new* search terms.
 
 ---
@@ -127,7 +127,7 @@ never visible to anyone else). This resolves to **4+**.
 
 ## 10. App Privacy — "nutrition label" (Data collection) answers
 
-Loopa has no analytics, no ads, no crash reporting SDK, and no third-party trackers —
+Loopa Pro has no analytics, no ads, no crash reporting SDK, and no third-party trackers —
 `mobile/package.json` only pulls in Expo/React Navigation/Redux, nothing else. The
 answers below reflect exactly what the app collects, per `backend/src/routes/`.
 
@@ -140,7 +140,7 @@ answers below reflect exactly what the app collects, per `backend/src/routes/`.
 
 **Everything else: mark "Data Not Collected"** — Location, Contacts, Health &
 Fitness, Financial Info, Browsing/Search History, Identifiers, Usage Data,
-Diagnostics, Photos/Videos/Audio, Purchases. Loopa's `infoPlist` requests no
+Diagnostics, Photos/Videos/Audio, Purchases. Loopa Pro's `infoPlist` requests no
 device permissions, so this matches reality.
 
 **"Data Used to Track You":** None — answer "No" when asked if you or third-party
