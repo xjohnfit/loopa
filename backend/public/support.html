@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Support — Loopa</title>
+<title>Support — Loopa Pro</title>
 <style>
   :root { color-scheme: light dark; }
   body {
@@ -12,11 +12,6 @@
     line-height: 1.6;
     color: #1a1a2e;
     background: #fafafc;
-  }
-  @media (prefers-color-scheme: dark) {
-    body { color: #e7e6f0; background: #0b0c1e; }
-    a { color: #a99bff; }
-    .card { background: #14152c; border-color: #262845; }
   }
   main { max-width: 680px; margin: 0 auto; padding: 48px 20px 80px; }
   h1 { font-size: 28px; margin-bottom: 8px; }
@@ -35,25 +30,32 @@
   summary { cursor: pointer; font-weight: 600; }
   details p { margin-top: 8px; color: #444; }
   @media (prefers-color-scheme: dark) { details p { color: #c3c2d6; } }
+  /* Dark mode goes last so it overrides the rules above */
+  @media (prefers-color-scheme: dark) {
+    body { color: #e7e6f0; background: #0b0c1e; }
+    a { color: #a99bff; }
+    p.lead { color: #a3a2b8; }
+    .card { background: #14152c; border-color: #262845; }
+  }
 </style>
 </head>
 <body>
 <main>
-  <div class="brand"><div class="dot"></div><span>Loopa</span></div>
+  <div class="brand"><div class="dot"></div><span>Loopa Pro</span></div>
   <h1>Support</h1>
-  <p class="lead">Questions, bugs, or feedback about Loopa — get in touch and we'll get back to you.</p>
+  <p class="lead">Questions, bugs, or feedback about Loopa Pro — get in touch and we'll get back to you.</p>
 
   <div class="card">
     <strong>Email support</strong>
     <p>The fastest way to reach us:</p>
-    <a class="button" href="mailto:xjohnfitcodes@gmail.com?subject=Loopa%20Support">xjohnfitcodes@gmail.com</a>
+    <a class="button" href="mailto:xjohnfitcodes@gmail.com?subject=Loopa%20Pro%20Support">xjohnfitcodes@gmail.com</a>
   </div>
 
   <h2>Common questions</h2>
 
   <details>
     <summary>How do I delete my account?</summary>
-    <p>Email us from the address on your account and we'll delete your account and all associated data within 7 days. See the <a href="/privacy">Privacy Policy</a> for details.</p>
+    <p>In the app, open Manage Tasks and tap Delete Account at the bottom of the screen. This permanently deletes your account and everything in it, and can't be undone. If you can't sign in, email us from the address on your account and we'll delete it within 7 days. See the <a href="/privacy">Privacy Policy</a> for details.</p>
   </details>
 
   <details>
@@ -63,7 +65,7 @@
 
   <details>
     <summary>Why do all tasks need a category?</summary>
-    <p>Categories are how Loopa groups your day so it reads at a glance instead of as a flat list. Every task belongs to exactly one category — create one with a name and color in a few seconds from the task form.</p>
+    <p>Categories are how Loopa Pro groups your day so it reads at a glance instead of as a flat list. Every task belongs to exactly one category — create one with a name and color in a few seconds from the task form.</p>
   </details>
 
   <details>
@@ -73,7 +75,7 @@
 
   <details>
     <summary>Is there an Android version?</summary>
-    <p>Not yet — Loopa is currently iOS-only. Android support is planned.</p>
+    <p>Not yet — Loopa Pro is currently iOS-only. Android support is planned.</p>
   </details>
 
 </main>
