@@ -13,11 +13,6 @@
     color: #1a1a2e;
     background: #fafafc;
   }
-  @media (prefers-color-scheme: dark) {
-    body { color: #e7e6f0; background: #0b0c1e; }
-    a { color: #a99bff; }
-    .card { background: #14152c; border-color: #262845; }
-  }
   main { max-width: 680px; margin: 0 auto; padding: 48px 20px 80px; }
   h1 { font-size: 28px; margin-bottom: 8px; }
   p.lead { color: #6b6b80; margin-bottom: 32px; }
@@ -35,6 +30,13 @@
   summary { cursor: pointer; font-weight: 600; }
   details p { margin-top: 8px; color: #444; }
   @media (prefers-color-scheme: dark) { details p { color: #c3c2d6; } }
+  /* Dark mode goes last so it overrides the rules above */
+  @media (prefers-color-scheme: dark) {
+    body { color: #e7e6f0; background: #0b0c1e; }
+    a { color: #a99bff; }
+    p.lead { color: #a3a2b8; }
+    .card { background: #14152c; border-color: #262845; }
+  }
 </style>
 </head>
 <body>
@@ -53,7 +55,7 @@
 
   <details>
     <summary>How do I delete my account?</summary>
-    <p>Email us from the address on your account and we'll delete your account and all associated data within 7 days. See the <a href="/privacy">Privacy Policy</a> for details.</p>
+    <p>In the app, open Manage Tasks and tap Delete Account at the bottom of the screen. This permanently deletes your account and everything in it, and can't be undone. If you can't sign in, email us from the address on your account and we'll delete it within 7 days. See the <a href="/privacy">Privacy Policy</a> for details.</p>
   </details>
 
   <details>

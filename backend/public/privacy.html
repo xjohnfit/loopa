@@ -13,12 +13,6 @@
     color: #1a1a2e;
     background: #fafafc;
   }
-  @media (prefers-color-scheme: dark) {
-    body { color: #e7e6f0; background: #0b0c1e; }
-    a { color: #a99bff; }
-    .card { background: #14152c; border-color: #262845; }
-    code { background: #1e2040; }
-  }
   main { max-width: 680px; margin: 0 auto; padding: 48px 20px 80px; }
   h1 { font-size: 28px; margin-bottom: 4px; }
   .updated { color: #6b6b80; font-size: 14px; margin-bottom: 32px; }
@@ -30,6 +24,14 @@
   .brand { display: flex; align-items: center; gap: 10px; margin-bottom: 24px; }
   .dot { width: 12px; height: 12px; border-radius: 4px; background: linear-gradient(135deg, #6D5DF6, #4338CA); }
   .brand span { font-weight: 700; letter-spacing: -0.02em; }
+  /* Dark mode goes last so it overrides the rules above */
+  @media (prefers-color-scheme: dark) {
+    body { color: #e7e6f0; background: #0b0c1e; }
+    a { color: #a99bff; }
+    .updated { color: #a3a2b8; }
+    .card { background: #14152c; border-color: #262845; }
+    code { background: #1e2040; }
+  }
 </style>
 </head>
 <body>
@@ -61,7 +63,7 @@
   <p>Data is stored in a managed PostgreSQL database (Neon) accessed only over encrypted (TLS) connections, behind an API served over HTTPS.</p>
 
   <h2>Data retention & deletion</h2>
-  <p>Your data is retained as long as your account exists. To delete your account and all associated data, email <a href="mailto:xjohnfitcodes@gmail.com">xjohnfitcodes@gmail.com</a> from the address on your account and we'll delete it within 7 days.</p>
+  <p>Your data is retained as long as your account exists. You can delete it yourself in the app: open Manage Tasks and tap Delete Account at the bottom of the screen. This permanently deletes your account, tasks, categories, and completion history, and can't be undone. If you can't sign in, email <a href="mailto:xjohnfitcodes@gmail.com">xjohnfitcodes@gmail.com</a> from the address on your account and we'll delete it within 7 days.</p>
 
   <h2>Children's privacy</h2>
   <p>Loopa Pro is not directed at children under 13, and we do not knowingly collect information from children under 13.</p>
