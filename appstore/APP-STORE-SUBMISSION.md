@@ -1,16 +1,16 @@
 # Loopa Pro — App Store Connect submission content
 
-Everything below is ready to copy-paste into App Store Connect. Screenshots are in
-`appstore/screenshots/`. See the bottom of this file for what's still manual.
+Everything below is ready to copy-paste into App Store Connect. Screenshots live
+in Google Drive, not in this repo: `My Drive/Loopa/Marketing/2026-12/app-store-screenshots/`. See the bottom of this file for what's still manual.
 
 ---
 
 ## 1. Screenshots
 
-| Device requirement | Folder | Resolution | Status |
+| Device requirement | Drive folder | Resolution | Status |
 |---|---|---|---|
-| iPhone 6.9" (iPhone 17 Pro Max / 16 Pro Max) | `appstore/screenshots/iphone-6.9/` | 1320 × 2868 | ✅ 4 shots |
-| iPad 13" (iPad Pro 13-inch M5) | `appstore/screenshots/ipad-13/` | 2064 × 2752 | ✅ 4 shots |
+| iPhone 6.9" (iPhone 17 Pro Max / 16 Pro Max) | `iphone-6.9/` | 1320 × 2868 | ✅ 4 shots |
+| iPad 13" (iPad Pro 13-inch M5) | `ipad-13/` | 2064 × 2752 | ✅ 4 shots |
 
 Apple auto-scales these to every other required size, so no other sizes are needed
 (app supports tablet, so iPad screenshots are mandatory, not optional).
@@ -21,9 +21,8 @@ Shot order (same on both devices):
 3. `03_taskform.png` — Add Task: recurring/one-off toggle + category chips
 4. `04_calendar.png` — Expanded month calendar picker
 
-Captured from a real signed-in account with representative data (categories:
-Morning Routine, Work, Health, Home; a mix of recurring + one-off tasks; 50%
-day progress) — not empty states.
+Each is a real capture of the app (1.0.1, sample data, 50% day progress) framed with
+the logo, the "Loopa Pro" name and a one-line caption.
 
 ---
 
@@ -151,7 +150,7 @@ partners track users across apps/websites.
 ## Still manual (needs your Apple Developer / App Store Connect access)
 
 1. Deploy the `/privacy` and `/support` backend routes (see §7 above).
-2. Upload the 8 screenshots from `appstore/screenshots/` to the corresponding
+2. Upload the 8 screenshots from Google Drive (see §1) to the corresponding
    device-size slots in App Store Connect → your app → App Store tab. Make sure
    the 1320×2868 shots go in the **6.9" Display** slot specifically — App Store
    Connect also shows a legacy 6.5"/6.7" slot that expects older sizes
@@ -159,8 +158,8 @@ partners track users across apps/websites.
 3. Paste in the copy from sections 2–6 above.
 4. Fill in the Age Rating questionnaire (§9) and the App Privacy questions (§10)
    in App Store Connect's web UI — these aren't settable from a config file.
-5. ✅ App Review sign-in account created and seeded with representative data
-   (matches the screenshots). Credentials are in `appstore/REVIEW-CREDENTIALS.local.md`
+5. ✅ App Review sign-in account created and seeded with representative data.
+   Credentials are in `appstore/REVIEW-CREDENTIALS.local.md`
    (gitignored, not in this doc since the repo is public) — paste them into
    **App Review Information → Sign-In Information** and toggle "Sign-in required" on.
 6. Confirm the build you want reviewed is already uploaded via EAS Submit

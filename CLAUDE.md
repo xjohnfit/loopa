@@ -12,7 +12,7 @@ Loopa Pro is a daily task planner: React Native/Expo mobile app + Express/Postgr
 backend/      Express API — auth, tasks, categories, days
 mobile/       Expo / React Native app
 kubernetes/   Deployment manifests (templated with envsubst, rendered per-deploy)
-appstore/     App Store submission writeup + screenshots (REVIEW-CREDENTIALS.local.md is gitignored)
+appstore/     App Store submission writeup (screenshots live in Google Drive; REVIEW-CREDENTIALS.local.md is gitignored)
 design/       Logo master (brand/mark.svg) + transparent export; not served or bundled
 .github/workflows/  CI/CD pipeline (deploy.yml)
 ```
