@@ -28,7 +28,7 @@ const PORT = process.env.PORT || 5000;
 
 runMigrations()
   .then(() => {
-    app.listen(PORT, () => console.log(`Loopa API running on :${PORT}`));
+    app.listen(PORT, () => console.log(`Loopa Pro API running on :${PORT}`));
   })
   .catch((err) => {
     console.error('Failed to run migrations', err);
