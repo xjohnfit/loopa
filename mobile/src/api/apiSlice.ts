@@ -1,5 +1,6 @@
 import { createApi, fetchBaseQuery } from '@reduxjs/toolkit/query/react';
 import type { RootState } from '../app/store';
+import { Alert } from 'react-native';
 
 const BASE_URL = 'https://api.loopa.codewithxjohn.com/api';
 
@@ -121,7 +122,26 @@ export const apiSlice = createApi({
                 method: 'PATCH',
                 body: { completed },
             }),
-            invalidatesTags: ['Day'],
+            async onQueryStarted(
+                { date, taskId, completed },
+                { dispatch, queryFulfilled },
+            ) {
+                const patchResult = dispatch(
+                    apiSlice.util.updateQueryData('getDay', date, (draft) => {
+                        const task = draft.find((t) => t.id === taskId);
+                        if (task) task.completed = completed;
+                    }),
+                );
+                try {
+                    await queryFulfilled;
+                } catch {
+                    patchResult.undo();
+                    Alert.alert(
+                        'Something went wrong',
+                        'Could not update the task. Please try again.',
+                    );
+                }
+            },
         }),
     }),
 });
