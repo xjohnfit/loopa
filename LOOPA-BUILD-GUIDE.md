@@ -373,6 +373,8 @@ export const apiSlice = createApi({
 });
 ```
 
+`toggleTaskCompletion` is optimistic: `onQueryStarted` updates the cached `getDay` list right away, so the checkbox and progress ring respond without waiting for the server. If the request fails, the change is undone and an alert is shown. It doesn't invalidate the `Day` tag, so a tick doesn't refetch the whole day.
+
 ### 4.3 Auth flow — `src/features/auth/`, `AuthScreen.tsx`, `RootNavigator.tsx`
 
 `authSlice.ts` holds `{ token, status: 'loading' | 'ready' }`. `tokenStorage.ts` wraps `expo-secure-store` (not `AsyncStorage` — tokens shouldn't sit in plain storage). Three thunks:

@@ -27,8 +27,8 @@
     "android": "expo start --android",
     "ios": "expo start --ios",
     "web": "expo start --web",
-    "build:ios": "eas build --platform ios",
-    "submit:ios": "eas submit --platform ios"
+    "build:ios": "npx eas-cli build --platform ios",
+    "submit:ios": "npx eas-cli submit --platform ios"
   },
   "private": true
 }
