@@ -40,7 +40,7 @@ export default function AuthScreen() {
       >
         <View style={styles.content}>
           <Text style={[theme.typography.largeTitle, { color: theme.colors.primary, textAlign: 'center' }]}>
-            Loopa
+            Loopa Pro
           </Text>
           <Text
             style={[

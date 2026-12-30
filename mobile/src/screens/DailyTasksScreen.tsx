@@ -44,7 +44,7 @@ export default function DailyTasksScreen({ navigation }: any) {
   return (
     <Screen>
       <View style={styles.topBar}>
-        <Text style={[theme.typography.title, { color: theme.colors.primary }]}>Loopa</Text>
+        <Text style={[theme.typography.title, { color: theme.colors.primary }]}>Loopa Pro</Text>
         <IconButton
           name="list"
           onPress={() => navigation.navigate('ManageTasks')}

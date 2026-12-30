@@ -1,10 +1,9 @@
 #!/usr/bin/env python3
-"""Generates Loopa's app icon, adaptive icon layers, splash mark, and favicon.
+"""Generates Loopa Pro's app icon, adaptive icon layers, splash mark, and favicon.
 
-Brand mark: an open abstract loop whose tail sweeps inward — evokes both
-"loop" (the app's name) and the daily-progress ring already used in the app
-UI (mobile/src/components/ui/ProgressRing.tsx). The mark itself lives as a
-vector at marketing/loopa-mark.svg (source of truth); this script rasterizes
+Brand mark: one continuous stroke that reads as both a cursive "L" and a
+loop (the app's name). The mark itself lives as a
+vector at design/brand/mark.svg (source of truth); this script rasterizes
 it via `rsvg-convert` at whatever size/color/background each output needs.
 Re-run after changing the palette in mobile/src/theme/colors.ts, or after
 editing the mark's SVG, to keep every exported size in sync.
@@ -23,8 +22,8 @@ SS = 4  # supersample factor for smooth anti-aliased curves
 OUT = "assets"
 
 SCRIPT_DIR = Path(__file__).resolve().parent
-MARK_SVG = SCRIPT_DIR / "../../marketing/loopa-mark.svg"
-PORTFOLIO_PNG = SCRIPT_DIR / "../../marketing/loopa-mark-1024-transparent.png"
+MARK_SVG = SCRIPT_DIR / "../../design/brand/mark.svg"
+PORTFOLIO_PNG = SCRIPT_DIR / "../../design/brand/mark-1024-transparent.png"
 
 VIOLET = (109, 93, 246)      # #6D5DF6
 INDIGO = (67, 56, 202)       # #4338CA
@@ -66,8 +65,8 @@ _mark_source = MARK_SVG.read_text()
 
 
 def render_mark(size_px, rgb_color):
-    """Rasterizes marketing/loopa-mark.svg at size_px, recolored to rgb_color, transparent bg."""
-    recolored = re.sub(r'fill="#[0-9A-Fa-f]{6}"', f'fill="{hexcolor(rgb_color)}"', _mark_source, count=1)
+    """Rasterizes design/brand/mark.svg at size_px, recolored to rgb_color, transparent bg."""
+    recolored = re.sub(r'stroke="#[0-9A-Fa-f]{6}"', f'stroke="{hexcolor(rgb_color)}"', _mark_source, count=1)
     with tempfile.NamedTemporaryFile(suffix=".svg", mode="w", delete=False) as f:
         f.write(recolored)
         tmp_path = f.name
@@ -139,7 +138,7 @@ if __name__ == "__main__":
     save(composed_icon(196, ("gradient", VIOLET, INDIGO), WHITE, 0.72, corner_radius_ratio=0.22), "favicon.png")
 
     # Portfolio mark — transparent background, no OS safe-zone constraint, so it
-    # can fill more of the frame. Not used by the app itself; lives in ../marketing.
+    # can fill more of the frame. Not used by the app itself; lives in ../design/brand.
     portfolio = composed_icon(1024, ("transparent",), VIOLET, 0.8)
     portfolio.save(PORTFOLIO_PNG, optimize=True)
     print(f"wrote {PORTFOLIO_PNG}  {portfolio.size[0]}x{portfolio.size[1]}")

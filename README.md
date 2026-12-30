@@ -1,6 +1,6 @@
 <div align="center">
 
-# Loopa
+# Loopa Pro
 
 ### A daily task planner built to actually get used — not just installed and forgotten.
 
@@ -19,9 +19,9 @@
 
 ---
 
-## Why Loopa
+## Why Loopa Pro
 
-Most to-do apps make you choose between "simple" and "actually useful." Loopa doesn't. It separates the two kinds of things that live on a real daily list — the routine you repeat every day, and the one-off thing you just need to remember *today* — instead of dumping both into one undifferentiated pile that gets messier the longer you use the app. Every task belongs to a color-coded category, and both the daily view and your task list are grouped by it automatically, so your day reads at a glance instead of as a wall of text.
+Most to-do apps make you choose between "simple" and "actually useful." Loopa Pro doesn't. It separates the two kinds of things that live on a real daily list — the routine you repeat every day, and the one-off thing you just need to remember *today* — instead of dumping both into one undifferentiated pile that gets messier the longer you use the app. Every task belongs to a color-coded category, and both the daily view and your task list are grouped by it automatically, so your day reads at a glance instead of as a wall of text.
 
 It's not a tutorial project pretending to be a real app. It's a real app: email/password accounts with properly isolated user data, a production Postgres database, a Dockerized API running on a real Kubernetes cluster behind HTTPS, a CI/CD pipeline that tests, security-scans, and gates every deploy behind manual approval — and a native iOS build shipped through EAS. Everything below is what's actually running, not what's planned.
 
@@ -103,7 +103,7 @@ loopa/
   backend/         Express API — auth, tasks, categories, days
   mobile/          Expo / React Native app
   kubernetes/      Deployment manifests (templated, rendered per-deploy)
-  marketing/       Transparent-background mark export + banners for external/portfolio use
+  design/          Logo master (SVG) + transparent export for external/portfolio use
   .github/workflows/  CI/CD pipeline
 ```
 
