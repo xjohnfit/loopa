@@ -10,6 +10,7 @@ in Google Drive, not in this repo: `My Drive/Loopa/Marketing/2026-12/app-store-s
 | Device requirement | Drive folder | Resolution | Status |
 |---|---|---|---|
 | iPhone 6.9" (iPhone 17 Pro Max / 16 Pro Max) | `iphone-6.9/` | 1320 × 2868 | ✅ 4 shots |
+| iPhone 6.5" (only if App Store Connect shows this slot) | `iphone-6.5/` | 1284 × 2778 | ✅ 4 shots |
 | iPad 13" (iPad Pro 13-inch M5) | `ipad-13/` | 2064 × 2752 | ✅ 4 shots |
 
 Apple auto-scales these to every other required size, so no other sizes are needed
